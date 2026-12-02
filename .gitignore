@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# builds
+.next/
+out/
+dist/
+build/
+target/
+
+# secrets — NEVER commit keys, even devnet ones
+*.json.keypair
+devnet-wallet.json
+*-wallet.json
+keypair*.json
+.env
+.env.*
+!.env.example
+.secrets/
+
+# logs / data
+*.log
+keeper/data/
+registry.local.json
+# app runtime data: price snapshots recorded from live page views —
+# local-only by decision (Day 5), they are this host's own read log,
+# not source. The registry (registry/markets.json) IS committed.
+app/data/
+
+# misc
+.DS_Store
+.vercel
